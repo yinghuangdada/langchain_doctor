@@ -1,0 +1,89 @@
+# ==================== Python 虚拟环境（重点排除）====================
+# 通用虚拟环境目录
+venv/
+env/
+.venv/
+.env/
+venv_*/
+env_*/
+__venv__/
+
+# 虚拟环境相关文件
+*.venv
+*.env
+
+# ==================== Python 编译/缓存文件 ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==================== 日志、临时文件 ====================
+*.log
+logs/
+log/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# ==================== 环境变量、密钥配置 ====================
+.env
+.env.local
+.env.development
+.env.production
+*.env
+secrets.py
+
+# ==================== IDE / 编辑器配置 ====================
+# VS Code
+.vscode/
+*.code-workspace
+# PyCharm / JetBrains
+.idea/
+*.iml
+# Jupyter
+.ipynb_checkpoints/
+# Vim / Emacs
+*.swp
+*.swo
+
+# ==================== 数据库、缓存、本地数据 ====================
+*.db
+*.sqlite
+*.sqlite3
+data/
+static/
+media/
+cache/
+
+# ==================== 前端项目不需要上传的 ====================
+
+node_modules
+dist
+.DS_Store
+*.local
+.vscode
+.idea
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
